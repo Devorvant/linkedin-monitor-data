@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T05:11:37+00:00",
+  "generated_at": "2026-12-07T05:11:40+00:00",
   "status": "OK",
-  "captured_at": "2026-12-06T08:11:10+03:00",
+  "captured_at": "2026-12-07T08:11:09+03:00",
   "parser_version": "4.4",
   "summary": {
-    "orders": 86,
-    "remote_orders": 69,
-    "with_budget": 64,
+    "orders": 71,
+    "remote_orders": 55,
+    "with_budget": 53,
     "profile_relevant": 24,
     "high_fit": 3,
     "categories": {
-      "other": 32,
-      "ai_data": 5,
-      "software": 4,
-      "education": 26,
-      "engineering": 14,
-      "controls": 2,
-      "embedded": 3
+      "other": 20,
+      "software": 5,
+      "education": 22,
+      "ai_data": 6,
+      "engineering": 15,
+      "embedded": 2,
+      "controls": 1
     },
-    "new_observed": 25,
-    "unique_observed": 1177,
-    "scans": 30,
+    "new_observed": 21,
+    "unique_observed": 1198,
+    "scans": 31,
     "first_capture": "2026-08-23T20:51:51+03:00",
-    "last_capture": "2026-12-06T08:11:10+03:00"
+    "last_capture": "2026-12-07T08:11:09+03:00"
   },
   "warning": null,
   "daily": [
@@ -526,9 +526,73 @@
         "controls": 2,
         "embedded": 3
       }
+    },
+    {
+      "date": "2026-12-07",
+      "scans": 1,
+      "new_observed": 21,
+      "orders": 71,
+      "remote_orders": 55,
+      "with_budget": 53,
+      "profile_relevant": 24,
+      "high_fit": 3,
+      "categories": {
+        "other": 20,
+        "software": 5,
+        "education": 22,
+        "ai_data": 6,
+        "engineering": 15,
+        "embedded": 2,
+        "controls": 1
+      }
     }
   ],
   "runs": [
+    {
+      "scan_id": "c43ae13e33fedf18",
+      "date": "2026-12-07",
+      "captured_at": "2026-12-07T08:11:09+03:00",
+      "source_filename": "profi_orders_2026-12-07_08-11-09.mhtml",
+      "parser_version": "4.4",
+      "new_observed": 21,
+      "new_ids": [
+        "96737492",
+        "96708755",
+        "96737764",
+        "96737675",
+        "96547456",
+        "96730034",
+        "96736595",
+        "95707064",
+        "96737811",
+        "96548247",
+        "96736719",
+        "96725819",
+        "96712400",
+        "96736088",
+        "96734521",
+        "96718996",
+        "96596576",
+        "96734484",
+        "96732040",
+        "96736690",
+        "96710030"
+      ],
+      "orders": 71,
+      "remote_orders": 55,
+      "with_budget": 53,
+      "profile_relevant": 24,
+      "high_fit": 3,
+      "categories": {
+        "other": 20,
+        "software": 5,
+        "education": 22,
+        "ai_data": 6,
+        "engineering": 15,
+        "embedded": 2,
+        "controls": 1
+      }
+    },
     {
       "scan_id": "2731795a129aa2e6",
       "date": "2026-12-06",

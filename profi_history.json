@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T05:11:37+00:00",
+  "generated_at": "2026-12-07T05:11:40+00:00",
   "processed_source_commits": [
     "c6c6d71d477c9071d696671822e165bdd68ba79a",
     "700e6ac779ad6f9af30283f670e73a3db2aad6ae",
@@ -32,7 +32,8 @@
     "770f70739a9c4fc21206c1a6463e84e325698fcc",
     "d7f41b049bf7819711a52007284ed6123426fe4a",
     "849c118d590eab5ffbb6fe79179221bfc6b9c704",
-    "cd5021abfcfa3e0f1cb2b7f70a7a1f63d1de2b6e"
+    "cd5021abfcfa3e0f1cb2b7f70a7a1f63d1de2b6e",
+    "b9e129d6f8a2855fca939b998eb75313f7f458f7"
   ],
   "orders": [
     {
@@ -8805,10 +8806,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-10-13T08:16:08+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 23,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 24,
       "observed_dates": [
         "2026-10-13",
         "2026-10-14",
@@ -8831,7 +8832,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -15512,10 +15514,10 @@
       "remote": true,
       "location": "Ростов-на-Дону",
       "schedule": "",
-      "client": "Максим Гринберг Клиент запросил ещё отклики день назад",
-      "posted": "",
-      "posted_at": null,
-      "posted_at_precision": null,
+      "client": "Максим Гринберг Клиент запросил ещё отклики",
+      "posted": "2 дня назад",
+      "posted_at": "2026-12-05T08:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
       "budget": "",
       "budget_min_rub": null,
       "budget_max_rub": null,
@@ -15535,16 +15537,17 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: конструктор",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-10-23T08:16:08+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 5,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 6,
       "observed_dates": [
         "2026-10-23",
         "2026-10-25",
         "2026-10-26",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -21910,7 +21913,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96113318",
@@ -22143,10 +22146,10 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: конструктор",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-19T21:53:07+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 19,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 20,
       "observed_dates": [
         "2026-11-19",
         "2026-11-20",
@@ -22165,7 +22168,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -23349,10 +23353,10 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: конструктор, Инженер, чертеж",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-19T21:53:07+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 19,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 20,
       "observed_dates": [
         "2026-11-19",
         "2026-11-20",
@@ -23371,7 +23375,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -26127,9 +26132,9 @@
       "location": "Некрасовка 1.2 км",
       "schedule": "",
       "client": "Екатерина Школьник",
-      "posted": "Вчера в 17:16",
-      "posted_at": "2026-12-05T17:16:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 2500 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 2500,
@@ -26147,10 +26152,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-21T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 13,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 14,
       "observed_dates": [
         "2026-11-21",
         "2026-11-22",
@@ -26164,7 +26169,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -26253,7 +26259,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96259728",
@@ -27761,10 +27767,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-23T08:11:11+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 11,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 12,
       "observed_dates": [
         "2026-11-23",
         "2026-11-24",
@@ -27776,7 +27782,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -28684,7 +28691,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96343770",
@@ -28791,10 +28798,10 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: Python, Машинное обучен",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-24T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 13,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 14,
       "observed_dates": [
         "2026-11-24",
         "2026-11-25",
@@ -28808,7 +28815,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -29343,10 +29351,10 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: конструктор, AutoCAD",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-24T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 12,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 13,
       "observed_dates": [
         "2026-11-24",
         "2026-11-25",
@@ -29359,7 +29367,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -29391,10 +29400,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-24T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 11,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 12,
       "observed_dates": [
         "2026-11-24",
         "2026-11-25",
@@ -29406,7 +29415,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -30542,10 +30552,10 @@
       "remote": true,
       "location": "Санкт-Петербург",
       "schedule": "",
-      "client": "София Клиент запросил ещё отклики",
-      "posted": "9 часов назад",
-      "posted_at": "2026-12-05T23:11:10+03:00",
-      "posted_at_precision": "relative_estimate",
+      "client": "София Клиент запросил ещё отклики день назад",
+      "posted": "",
+      "posted_at": null,
+      "posted_at_precision": null,
       "budget": "до 900 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 900,
@@ -30563,10 +30573,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-25T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 8,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 9,
       "observed_dates": [
         "2026-11-25",
         "2026-11-26",
@@ -30575,7 +30585,8 @@
         "2026-11-29",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -30741,7 +30752,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96369015",
@@ -30950,9 +30961,9 @@
       "location": "Москва",
       "schedule": "",
       "client": "Михаил",
-      "posted": "24 ноября",
-      "posted_at": "2026-11-24",
-      "posted_at_precision": "inferred_year",
+      "posted": "Вчера в 11:28",
+      "posted_at": "2026-12-06T11:28:00+03:00",
+      "posted_at_precision": "minute",
       "budget": "",
       "budget_min_rub": null,
       "budget_max_rub": null,
@@ -30970,10 +30981,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-05",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-25T08:11:10+03:00",
-      "last_seen": "2026-12-05T08:11:10+03:00",
-      "times_seen": 11,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 12,
       "observed_dates": [
         "2026-11-25",
         "2026-11-26",
@@ -30985,9 +30996,10 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-07"
       ],
-      "is_current": false
+      "is_current": true
     },
     {
       "order_id": "96375803",
@@ -31215,10 +31227,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-25T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 12,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 13,
       "observed_dates": [
         "2026-11-25",
         "2026-11-26",
@@ -31231,7 +31243,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -31340,10 +31353,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-25T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 12,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 13,
       "observed_dates": [
         "2026-11-25",
         "2026-11-26",
@@ -31356,7 +31369,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -32373,7 +32387,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96404375",
@@ -33250,10 +33264,10 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: конструктор",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-27T08:11:11+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 10,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 11,
       "observed_dates": [
         "2026-11-27",
         "2026-11-28",
@@ -33264,7 +33278,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -33701,7 +33716,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96428137",
@@ -34821,16 +34836,17 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-28T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 5,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 6,
       "observed_dates": [
         "2026-11-28",
         "2026-12-01",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -35397,8 +35413,8 @@
       "location": "Красногвардейская 400 м",
       "schedule": "",
       "client": "Екатерина Клиент запросил ещё отклики",
-      "posted": "2 дня назад",
-      "posted_at": "2026-12-04T08:11:10+03:00",
+      "posted": "3 дня назад",
+      "posted_at": "2026-12-04T08:11:09+03:00",
       "posted_at_precision": "relative_estimate",
       "budget": "1200 ₽",
       "budget_min_rub": 1200,
@@ -35417,10 +35433,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-28T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 8,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 9,
       "observed_dates": [
         "2026-11-28",
         "2026-11-29",
@@ -35429,7 +35445,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -36569,8 +36586,8 @@
       "location": "Печатники 800 м",
       "schedule": "28 ноя. (Сб) - 29 ноя. (Вс)",
       "client": "Ксения Клиент запросил ещё отклики",
-      "posted": "7 дней назад",
-      "posted_at": "2026-11-29T08:11:10+03:00",
+      "posted": "8 дней назад",
+      "posted_at": "2026-11-29T08:11:09+03:00",
       "posted_at_precision": "relative_estimate",
       "budget": "до 100 000 ₽",
       "budget_min_rub": null,
@@ -36594,10 +36611,10 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: конструктор, Инженер, AutoCAD, Компас",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-29T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 8,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 9,
       "observed_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -36606,7 +36623,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -37410,10 +37428,10 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-11-30T08:11:09+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 7,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 8,
       "observed_dates": [
         "2026-11-30",
         "2026-12-01",
@@ -37421,7 +37439,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -37931,9 +37950,9 @@
       "location": "Москва",
       "schedule": "",
       "client": "Алёна",
-      "posted": "Вчера в 01:34",
-      "posted_at": "2026-12-05T01:34:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 2000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 2000,
@@ -37951,16 +37970,17 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-01T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 5,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 6,
       "observed_dates": [
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -38664,7 +38684,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96557732",
@@ -39883,16 +39903,17 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: Matlab, математическом модел",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-02T08:11:09+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 5,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 6,
       "observed_dates": [
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -39904,8 +39925,8 @@
       "location": "Москва",
       "schedule": "",
       "client": "Михаил Клиент запросил ещё отклики",
-      "posted": "4 дня назад",
-      "posted_at": "2026-12-02T08:11:10+03:00",
+      "posted": "5 дней назад",
+      "posted_at": "2026-12-02T08:11:09+03:00",
       "posted_at_precision": "relative_estimate",
       "budget": "",
       "budget_min_rub": null,
@@ -39926,16 +39947,17 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: инженер",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-02T08:11:09+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 5,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 6,
       "observed_dates": [
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -40187,9 +40209,9 @@
       "location": "Астрахань, улица Марии Максаковой, 18Б",
       "schedule": "Пн-вс 15:00-20:00",
       "client": "Анна Умриха | Head of HR",
-      "posted": "Вчера в 17:18",
-      "posted_at": "2026-12-05T17:18:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "",
       "budget_min_rub": null,
       "budget_max_rub": null,
@@ -40207,15 +40229,16 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-02T08:11:09+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 4,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 5,
       "observed_dates": [
         "2026-12-02",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -41055,7 +41078,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96623647",
@@ -41289,7 +41312,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96607136",
@@ -41822,7 +41845,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96611148",
@@ -41967,14 +41990,15 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: Python",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-04T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 3,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 4,
       "observed_dates": [
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -42054,7 +42078,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96629692",
@@ -42320,7 +42344,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96649099",
@@ -42396,7 +42420,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96652530",
@@ -42542,14 +42566,15 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: инженер",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-04T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 3,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 4,
       "observed_dates": [
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -42590,7 +42615,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96617542",
@@ -42820,7 +42845,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96649343",
@@ -43112,14 +43137,15 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-04T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 3,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 4,
       "observed_dates": [
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -43526,14 +43552,15 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-04T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 3,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 4,
       "observed_dates": [
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -43573,7 +43600,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96682612",
@@ -43611,7 +43638,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96672499",
@@ -43688,7 +43715,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96659290",
@@ -43718,13 +43745,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -43764,7 +43792,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96669734",
@@ -43843,7 +43871,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96673238",
@@ -43894,9 +43922,9 @@
       "location": "Москва",
       "schedule": "5 дек. (Сб)",
       "client": "Илаха",
-      "posted": "Вчера в 02:05",
-      "posted_at": "2026-12-05T02:05:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 500 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 500,
@@ -43914,13 +43942,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -43997,7 +44026,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96659976",
@@ -44027,13 +44056,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44045,9 +44075,9 @@
       "location": "Москва",
       "schedule": "5 дек. (Сб) - 12 дек. (Сб)",
       "client": "Вера",
-      "posted": "Вчера в 01:09",
-      "posted_at": "2026-12-05T01:09:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 5000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 5000,
@@ -44067,13 +44097,14 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: нейросет",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44105,13 +44136,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44264,7 +44296,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96678596",
@@ -44339,13 +44371,14 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: Конструктор, AutoCAD, чертеж",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44381,13 +44414,14 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: конструктор, Инженер, чертеж",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44421,13 +44455,14 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: Конструктор",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44459,13 +44494,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44608,13 +44644,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44626,8 +44663,8 @@
       "location": "Савёлки • Зеленоград, к601А",
       "schedule": "",
       "client": "Elvira Клиент запросил ещё отклики",
-      "posted": "11 часов назад",
-      "posted_at": "2026-12-05T21:11:10+03:00",
+      "posted": "18 часов назад",
+      "posted_at": "2026-12-06T14:11:09+03:00",
       "posted_at_precision": "relative_estimate",
       "budget": "до 1600 ₽",
       "budget_min_rub": null,
@@ -44646,13 +44683,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44664,9 +44702,9 @@
       "location": "Москва и область",
       "schedule": "5 дек. (Сб) - 12 дек. (Сб)",
       "client": "Вячеслав",
-      "posted": "Вчера в 00:25",
-      "posted_at": "2026-12-05T00:25:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 40 000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 40000,
@@ -44686,13 +44724,14 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: STM32",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44761,13 +44800,14 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-05T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 3,
       "observed_dates": [
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44881,7 +44921,7 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96705843",
@@ -44918,7 +44958,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96695757",
@@ -44928,9 +44968,9 @@
       "location": "Москва",
       "schedule": "5 дек. (Сб)",
       "client": "Илья",
-      "posted": "Вчера в 15:54",
-      "posted_at": "2026-12-05T15:54:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 2000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 2000,
@@ -44948,12 +44988,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -44965,8 +45006,8 @@
       "location": "Уфа +2 часа",
       "schedule": "1 янв. 2027 (Пт)",
       "client": "Дмитрий",
-      "posted": "Вчера в 15:40",
-      "posted_at": "2026-12-05T15:40:00+03:00",
+      "posted": "Вчера в 12:51",
+      "posted_at": "2026-12-06T12:51:00+03:00",
       "posted_at_precision": "minute",
       "budget": "до 1 ₽",
       "budget_min_rub": null,
@@ -44987,12 +45028,13 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: Python",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45031,7 +45073,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96709502",
@@ -45068,7 +45110,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96703252",
@@ -45078,9 +45120,9 @@
       "location": "Новосибирск +4 часа",
       "schedule": "7 дек. (Пн)",
       "client": "Артём",
-      "posted": "Вчера в 20:45",
-      "posted_at": "2026-12-05T20:45:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 1000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 1000,
@@ -45101,12 +45143,13 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: Машинное обучен, нейросет",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45118,9 +45161,9 @@
       "location": "Москва",
       "schedule": "5 дек. (Сб)",
       "client": "Елена Клиент изучает цены",
-      "posted": "Вчера в 22:37",
-      "posted_at": "2026-12-05T22:37:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 5000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 5000,
@@ -45138,12 +45181,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45182,7 +45226,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96704045",
@@ -45219,7 +45263,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96701643",
@@ -45229,9 +45273,9 @@
       "location": "Санкт-Петербург",
       "schedule": "30 янв. 2027 (Сб)",
       "client": "Ольга",
-      "posted": "Вчера в 19:38",
-      "posted_at": "2026-12-05T19:38:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 5000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 5000,
@@ -45249,12 +45293,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45266,9 +45311,9 @@
       "location": "Москва",
       "schedule": "25 дек. (Пт)",
       "client": "Алексей",
-      "posted": "Вчера в 19:37",
-      "posted_at": "2026-12-05T19:37:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "",
       "budget_min_rub": null,
       "budget_max_rub": null,
@@ -45286,12 +45331,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45303,9 +45349,9 @@
       "location": "Москва",
       "schedule": "5 дек. (Сб)",
       "client": "Антон",
-      "posted": "Вчера в 16:23",
-      "posted_at": "2026-12-05T16:23:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 30 000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 30000,
@@ -45313,9 +45359,7 @@
       "budget_unit": null,
       "budget_unit_source": null,
       "card_source": "new_board",
-      "badges": [
-        "Топ-заказ"
-      ],
+      "badges": [],
       "parser_warnings": [],
       "url": "https://profi.ru/backoffice/n.php?o=96696556",
       "category": "other",
@@ -45325,12 +45369,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45371,7 +45416,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96701466",
@@ -45408,7 +45453,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96685441",
@@ -45418,9 +45463,9 @@
       "location": "Москва",
       "schedule": "5 дек. (Сб) - 7 дек. (Пн)",
       "client": "Михаил",
-      "posted": "Вчера в 10:28",
-      "posted_at": "2026-12-05T10:28:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "",
       "budget_min_rub": null,
       "budget_max_rub": null,
@@ -45428,9 +45473,7 @@
       "budget_unit": null,
       "budget_unit_source": null,
       "card_source": "new_board",
-      "badges": [
-        "Топ-заказ"
-      ],
+      "badges": [],
       "parser_warnings": [],
       "url": "https://profi.ru/backoffice/n.php?o=96685441",
       "category": "engineering",
@@ -45442,12 +45485,13 @@
       ],
       "fit_reason": "Совпадения по ключевым словам: AutoCAD",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45486,7 +45530,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96701096",
@@ -45523,7 +45567,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96691097",
@@ -45560,7 +45604,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "95786790",
@@ -45570,9 +45614,9 @@
       "location": "Красногорск, Пионерская улица, 19А",
       "schedule": "Чт-пт 08:00-15:00",
       "client": "Колледж IT TOP",
-      "posted": "Вчера в 23:25",
-      "posted_at": "2026-12-05T23:25:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 1400 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 1400,
@@ -45590,12 +45634,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45607,9 +45652,9 @@
       "location": "Воронеж",
       "schedule": "",
       "client": "",
-      "posted": "Вчера в 22:21",
-      "posted_at": "2026-12-05T22:21:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "11 часов назад",
+      "posted_at": "2026-12-06T21:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
       "budget": "до 100 000 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 100000,
@@ -45627,12 +45672,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45671,7 +45717,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96698781",
@@ -45681,9 +45727,9 @@
       "location": "Москва",
       "schedule": "",
       "client": "",
-      "posted": "Вчера в 17:45",
-      "posted_at": "2026-12-05T17:45:00+03:00",
-      "posted_at_precision": "minute",
+      "posted": "5 декабря",
+      "posted_at": "2026-12-05",
+      "posted_at_precision": "inferred_year",
       "budget": "до 1500 ₽",
       "budget_min_rub": null,
       "budget_max_rub": 1500,
@@ -45701,12 +45747,13 @@
       "match_terms": [],
       "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
       "parser_version": "4.4",
-      "capture_day": "2026-12-06",
+      "capture_day": "2026-12-07",
       "first_seen": "2026-12-06T08:11:10+03:00",
-      "last_seen": "2026-12-06T08:11:10+03:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 2,
       "observed_dates": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ],
       "is_current": true
     },
@@ -45745,7 +45792,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96380051",
@@ -45782,7 +45829,7 @@
       "observed_dates": [
         "2026-12-06"
       ],
-      "is_current": true
+      "is_current": false
     },
     {
       "order_id": "96628914",
@@ -45818,6 +45865,796 @@
       "times_seen": 1,
       "observed_dates": [
         "2026-12-06"
+      ],
+      "is_current": false
+    },
+    {
+      "order_id": "96737492",
+      "title": "Помощь программиста",
+      "description": "Сбис · Настройка",
+      "remote": true,
+      "location": "Екатеринбург +2 часа",
+      "schedule": "7 дек. (Пн), 31 дек. (Чт)",
+      "client": "Ирина",
+      "posted": "37 минут назад",
+      "posted_at": "2026-12-07T07:34:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "до 1500 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 1500,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [
+        "Топ-заказ"
+      ],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96737492",
+      "category": "other",
+      "category_label": "Другие задачи",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96708755",
+      "title": "Айтишник-программист",
+      "description": "Цифровые фото · Фото · Пожелания и особенности: Нужен хороший специалист, через которого будет возможность покупать фотографии звезд, с различных зарубежных фотобанков. От 1000-1500 за фото, не выше данной стоимости · Интересуют: Бритни Спирс, Джастин Тимберлейк, Моника Белуччи · Нужны качественные и оригинальные фотографии, без участия ИИ, именно оригиналы · Ссылки на известные фотобанки · https://www.gettyimages.de/editorial-images · https://www.trunkarchive.com · https://www.augustimage.com · https://www.alamy.com",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "Никита",
+      "posted": "Вчера в 15:41",
+      "posted_at": "2026-12-06T15:41:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "до 1300 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 1300,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96708755",
+      "category": "other",
+      "category_label": "Другие задачи",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96737764",
+      "title": "Создание сайта",
+      "description": "Корпоративный сайт (сайт компании) · Платформа: WordPress · Функционал сайта: Подбор персонала · Контента нет",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "Виталина",
+      "posted": "13 минут назад",
+      "posted_at": "2026-12-07T07:58:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "до 2 000 000 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 2000000,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96737764",
+      "category": "software",
+      "category_label": "Сайты и приложения",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96737675",
+      "title": "Создание одностраничного сайта визитки",
+      "description": "Платформа: Bitrix · Функционал сайта: Сайт визитка ,лендинг · Контента нет",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "Инесса Клиент изучает цены",
+      "posted": "21 минуту назад",
+      "posted_at": "2026-12-07T07:50:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "до 15 000 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 15000,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96737675",
+      "category": "software",
+      "category_label": "Сайты и приложения",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96547456",
+      "title": "Физика",
+      "description": "Для себя · Здравствуйте! Ищу преподавателя для своего брата (36 лет), который в дальнейшем планирует освоить профессию автоэлектрика-диагноста · На данный момент его знания в области физики, электротехники и электроники практически отсутствуют, поэтому обучение необходимо начинать с самых основ · Первостепенная цель — сформировать фундаментальные знания в области электричества и магнетизма с последующим переходом к прикладной электротехнике",
+      "remote": false,
+      "location": "Сокол ещё 13",
+      "schedule": "",
+      "client": "Лёва",
+      "posted": "Вчера в 20:22",
+      "posted_at": "2026-12-06T20:22:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "от 1800 ₽",
+      "budget_min_rub": 1800,
+      "budget_max_rub": null,
+      "budget_kind": "lower_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96547456",
+      "category": "education",
+      "category_label": "Обучение",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96730034",
+      "title": "Художники",
+      "description": "Картина или рисунок на заказ · Техника исполнения: масло · По техническому заданию · Размер: 20*30 см · Количество: 1 шт · Пожелания и особенности: нужно написать новогоднюю картину маслом, на картине большая красивая елка, кошка, 4 человека(лица должны быть узнаваемы) · Референсы прикреплю ниже",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "21 дек. (Пн)",
+      "client": "Юлия Высокие шансы",
+      "posted": "Вчера в 20:41",
+      "posted_at": "2026-12-06T20:41:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "до 7000 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 7000,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96730034",
+      "category": "other",
+      "category_label": "Другие задачи",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96736595",
+      "title": "Сделать картинку через нейросеть",
+      "description": "Изображение: для сайта, для печати, для одежды, для корпоративной продукции, для каталога · Количество: 50 шт",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "Елена",
+      "posted": "2 часа назад",
+      "posted_at": "2026-12-07T06:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "до 30 000 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 30000,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96736595",
+      "category": "ai_data",
+      "category_label": "AI и обработка данных",
+      "profile_fit": "medium",
+      "fit_label": "Смежная задача",
+      "match_terms": [
+        "нейросет"
+      ],
+      "fit_reason": "Совпадения по ключевым словам: нейросет",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "95707064",
+      "title": "Теоретическая механика",
+      "description": "2 курс · Подготовка к экзамену в вузе · Вуз и специальность: МАДИ. Строительство уникальных зданий",
+      "remote": false,
+      "location": "Сокол",
+      "schedule": "",
+      "client": "Ольга",
+      "posted": "38 минут назад",
+      "posted_at": "2026-12-07T07:33:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "до 2200 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 2200,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=95707064",
+      "category": "engineering",
+      "category_label": "Инженерные задачи",
+      "profile_fit": "medium",
+      "fit_label": "Смежная задача",
+      "match_terms": [
+        "механик"
+      ],
+      "fit_reason": "Совпадения по ключевым словам: механик",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96737811",
+      "title": "Математика",
+      "description": "5 класс · Повышение успеваемости",
+      "remote": true,
+      "location": "Волгоград, улица Лавочкина, 7",
+      "schedule": "Пн-ср 15:00-17:00",
+      "client": "Олеся",
+      "posted": "9 минут назад",
+      "posted_at": "2026-12-07T08:02:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "750–850 ₽",
+      "budget_min_rub": 750,
+      "budget_max_rub": 850,
+      "budget_kind": "range",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96737811",
+      "category": "education",
+      "category_label": "Обучение",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96548247",
+      "title": "Физика",
+      "description": "1 курс · Повышение успеваемости · Вуз и специальность: Оператор металлообрабатывающих станков",
+      "remote": true,
+      "location": "Санкт-Петербург",
+      "schedule": "",
+      "client": "Альфия",
+      "posted": "2 часа назад",
+      "posted_at": "2026-12-07T06:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "900–1100 ₽",
+      "budget_min_rub": 900,
+      "budget_max_rub": 1100,
+      "budget_kind": "range",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96548247",
+      "category": "education",
+      "category_label": "Обучение",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96736719",
+      "title": "Математика",
+      "description": "7 класс · Повышение успеваемости · Пожелания и особенности: Онлайн-школа приглашает на работу преподавателей! · Условия работы: · 1. Стабильная работа с возможностью выбора нагрузки — от 10 часов в неделю · 2. Гибкий график, который легко совмещать с учебой или другой деятельностью: будни с 14:00 до 21:00 (Мск), выходные с 9:00 до 15:00 (Мск) · 3. Дистанционное преподавание из любого удобного места, на основе самозанятости или ИП · 4. Понятная и прозрачная система вознаграждения: вы сможете контролировать свои финансы в режиме онлайн; · 5. Бесплатный поток учеников - Вам не нужно заниматься поиском и привлечением учеников. Они уже ждут встречи с вами на онлайн-платформе! · 6. Оснащенный интерактивный онлайн-класс с возможностью загружать ваши материалы любого формата · Обязанности: · 1. Проводить диагностику знаний с новыми учениками; · 2. Составлять индивидуальную учебную программу для каждого ученика; · 3. Вести регулярные занятия на платформе; · 4. Давать обратную связь родителям о прогрессе учеников; · 5. Фиксировать отчетность по урокам · Требования: · 1. Возраст (от 19 до 60 лет) · 2. Гражданство Российской Федерации (необходимо иметь паспорт при себе на руках) · 3. Успешное прохождение тестирования по предмету и методике · 4. Понятная речь без серьезных дефектов · 5. Наличие оборудования: ноутбук или ПК с камерой и микрофоном, одноцветный фон и возможность обеспечить тишину во время уроков · 6. Опыт от 1ого года · 7. Готовность вести интерактивные уроки · Возможно сотрудничество со студентами",
+      "remote": true,
+      "location": "Санкт-Петербург",
+      "schedule": "",
+      "client": "София",
+      "posted": "2 часа назад",
+      "posted_at": "2026-12-07T06:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "до 800 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 800,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96736719",
+      "category": "education",
+      "category_label": "Обучение",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96725819",
+      "title": "Математика",
+      "description": "4 курс · Для себя · Вуз и специальность: It · Пожелания и особенности: Ищу репетитора по математике на длительный срок · Сын планирует учиться по IT-направлению, но математика была запущена примерно с 7-го класса. Необходимо восстановить пробелы в школьной программе, сформировать крепкую математическую базу и постепенно выйти на уровень, необходимый для обучения в IT-сфере · Ищу преподавателя, который умеет доступно объяснять сложные темы, заинтересовать ученика и выстроить системный план обучения с постепенным усложнением материала · Условия: · * Занятия 3 раза в неделю · * Продолжительность занятия — 1,5 часа (90 минут) · * Стоимость — 750 рублей за 90 минут · * Долгосрочное сотрудничество на регулярной основе · Рассмотрю также студентов старших курсов профильных вузов, которые хорошо знают математику и умеют понятно её объяснять · Важно! Рассматриваю предложения исключительно по указанной стоимости. Просьба не предлагать услуги по другой цене · При отклике просьба немного рассказать о себе, своём опыте и подходе к обучению",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "Мария",
+      "posted": "1 час назад",
+      "posted_at": "2026-12-07T07:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "до 1300 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 1300,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96725819",
+      "category": "education",
+      "category_label": "Обучение",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96712400",
+      "title": "Математика",
+      "description": "9 класс · Повышение успеваемости · Приглашаем преподавателей Математики и Физики в онлайн-школу — 1500–1800 ? за 60 минут · (Можно рассматривать как подработку или же вторую работу) · Мы — команда репетиторов, которая помогает преподавателям выходить на стабильный доход и расти в профессии. Сейчас расширяемся: поток учеников вырос, и нам нужны преподаватели по математике и физике. · Ищем тех, кто любит свой предмет, умеет объяснять понятно и замечает момент, когда ученик действительно разобрался. · Что предлагаем: · Ученики уже есть — искать заказы самостоятельно не нужно; · Готовые конспекты и банк задач — меньше рутины, больше преподавания; · Поддержка команды и обмен опытом — вы не одни; · Полностью гибкий график — сами выбираете дни и время занятий. · Что важно: · Подтверждённый опыт подготовки к ОГЭ, ЕГЭ или олимпиадам; · Умение объяснять через понятные примеры и проверять понимание; · Терпение, внимательность и уважительное общение с учениками; · Ответственное отношение к расписанию и договорённостям. · Что предстоит делать: · Проводить индивидуальные занятия в Яндекс Телемосте; · Помогать закрывать пробелы и готовиться к экзаменам; · Давать и проверять домашние задания; · Фиксировать пройденные темы и результаты занятий. · Работаем со школьниками 6–11 классов и студентами вузов",
+      "remote": true,
+      "location": "Омск +3 часа",
+      "schedule": "",
+      "client": "Даниил",
+      "posted": "7 часов назад",
+      "posted_at": "2026-12-07T01:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "",
+      "budget_min_rub": null,
+      "budget_max_rub": null,
+      "budget_kind": "unspecified",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96712400",
+      "category": "education",
+      "category_label": "Обучение",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96736088",
+      "title": "Математика",
+      "description": "1 курс · Курс начертательной геометрии вгту фмат · Вуз и специальность: Вгту самолетостроение",
+      "remote": true,
+      "location": "Воронеж",
+      "schedule": "",
+      "client": "Ирина Станкевич",
+      "posted": "5 часов назад",
+      "posted_at": "2026-12-07T03:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "1100–1400 ₽",
+      "budget_min_rub": 1100,
+      "budget_max_rub": 1400,
+      "budget_kind": "range",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96736088",
+      "category": "education",
+      "category_label": "Обучение",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96734521",
+      "title": "Математическая логика, теория алгоритмов",
+      "description": "4 курс · Подготовка к пересдаче контрольных и экзамена в вузе · Вуз и специальность: МИЭТ, Программная Инженерия",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "Кирилл Петров Клиент изучает цены",
+      "posted": "Вчера в 23:52",
+      "posted_at": "2026-12-06T23:52:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "до 1700 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 1700,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "new_board",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96734521",
+      "category": "engineering",
+      "category_label": "Инженерные задачи",
+      "profile_fit": "medium",
+      "fit_label": "Смежная задача",
+      "match_terms": [
+        "Инженер"
+      ],
+      "fit_reason": "Совпадения по ключевым словам: Инженер",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96718996",
+      "title": "Программисты",
+      "description": "Разработка игр · Переработать готовую игру · Игра: для установки на ПК · Игра: многопользовательская, массовая онлайн · Жанр: Survival · Платформа: Ue4-5 · Графика: 3D",
+      "remote": true,
+      "location": "Санкт-Петербург",
+      "schedule": "",
+      "client": "",
+      "posted": "Вчера в 14:14",
+      "posted_at": "2026-12-06T14:14:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "",
+      "budget_min_rub": null,
+      "budget_max_rub": null,
+      "budget_kind": "unspecified",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "carousel",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96718996",
+      "category": "software",
+      "category_label": "Сайты и приложения",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96596576",
+      "title": "Разработка на Arduino",
+      "description": "Программирование микроконтроллеров · Микроконтроллер: esp32 · Функции и задача устройства: Доделать схемотехнику и прошивку устройства · Сделать надо в сжатые сроки и еще вчера · Прошивка на Arduino IDE · Схемотехника в KiCad · Возможно посещение офиса компании",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "",
+      "posted": "Вчера в 16:21",
+      "posted_at": "2026-12-06T16:21:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "",
+      "budget_min_rub": null,
+      "budget_max_rub": null,
+      "budget_kind": "unspecified",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "carousel",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96596576",
+      "category": "embedded",
+      "category_label": "Электроника и робототехника",
+      "profile_fit": "high",
+      "fit_label": "Близко к профилю",
+      "match_terms": [
+        "микроконтроллер",
+        "Arduino"
+      ],
+      "fit_reason": "Совпадения по ключевым словам: микроконтроллер, Arduino",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96734484",
+      "title": "Разработка компьютерных игр",
+      "description": "Сделать проект под ключ · Игра: массовая онлайн · Жанр: шутер · Платформа: RuslEs · Графика: 3D",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "",
+      "posted": "Вчера в 23:50",
+      "posted_at": "2026-12-06T23:50:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "до 5000 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 5000,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "carousel",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96734484",
+      "category": "other",
+      "category_label": "Другие задачи",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96732040",
+      "title": "Доработка игр на Godot",
+      "description": "Разработать дизайн уровней, выполнить художественный дизайн · Игра: для установки на ПК · Игра: одиночная · Жанр: Хоррор · Графика: 3D",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "",
+      "posted": "Вчера в 21:58",
+      "posted_at": "2026-12-06T21:58:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "до 1000 ₽",
+      "budget_min_rub": null,
+      "budget_max_rub": 1000,
+      "budget_kind": "upper_bound",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "carousel",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96732040",
+      "category": "other",
+      "category_label": "Другие задачи",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96736690",
+      "title": "Unity разработка игр",
+      "description": "Сделать проект под ключ · Игра: VR (Meta Quest, Pico) · Игра: одиночная · Жанр: Симуляторы · Графика: 3D · Ищу Unity/C# разработчика для заказных VR-игр и приложений · Ищу разработчика для первого коммерческого VR-проекта и дальнейшего сотрудничества. Направление — заказные VR-игры и интерактивные приложения для зарубежных клиентов. Например, это может быть небольшая VR-игра или приложение для медитации. Конкретный бриф и целевой шлем согласуем по первому заказу · Я веду общение с заказчиком, согласую требования и собираю обратную связь. От разработчика жду оценки задач, реализации механик, сборки и тестирования на целевом шлеме. Работаем удалённо, код ведём в общем Git-репозитории · Как работаем · 1. Обсуждаем бриф и разбиваем проект на этапы. До старта каждого этапа согласуем результат, срок и стоимость · 2. Начинаем с оплачиваемого прототипа с ключевой механикой. Проверяем его на шлеме и согласуем следующий этап · 3. Доводим проект до финальной сборки и сдаём исходники. Оплату за каждый этап я перевожу после приёмки согласованного результата · 4. После сдачи первого проекта планирую перейти на фиксированную ежемесячную оплату. Сумму и загрузку согласуем отдельно",
+      "remote": true,
+      "location": "Красноярск +4 часа",
+      "schedule": "",
+      "client": "",
+      "posted": "2 часа назад",
+      "posted_at": "2026-12-07T06:11:09+03:00",
+      "posted_at_precision": "relative_estimate",
+      "budget": "",
+      "budget_min_rub": null,
+      "budget_max_rub": null,
+      "budget_kind": "unspecified",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "carousel",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96736690",
+      "category": "engineering",
+      "category_label": "Инженерные задачи",
+      "profile_fit": "medium",
+      "fit_label": "Смежная задача",
+      "match_terms": [
+        "механик"
+      ],
+      "fit_reason": "Совпадения по ключевым словам: механик",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
+      ],
+      "is_current": true
+    },
+    {
+      "order_id": "96710030",
+      "title": "Системный аналитик",
+      "description": "Разовая задача или временный проект · Онлайн-академия OnStudy (образовательные лицензии, работаем с 2020 года) ищет практикующего системного аналитика, чтобы вести модули программы «Системный аналитик»: записывать короткие видеоуроки (10-15 минут) и давать практические задания (требования, BPMN и UML, API, SQL, документация). Нужен реальный опыт от 3 лет в проектах, умение просто объяснять, готовность записываться в нашей студии в Москве или дистанционно. Мы берём на себя методиста, студию, монтаж, платформу, кураторов и продажи курса. Оплата на выбор: процент от оплат за ваши модули или фиксированная ставка. Опишите ваш опыт, приложите ссылки на проекты или выступления. Ответим в течение 5 рабочих дней",
+      "remote": true,
+      "location": "Москва",
+      "schedule": "",
+      "client": "",
+      "posted": "Вчера в 08:39",
+      "posted_at": "2026-12-06T08:39:00+03:00",
+      "posted_at_precision": "minute",
+      "budget": "",
+      "budget_min_rub": null,
+      "budget_max_rub": null,
+      "budget_kind": "unspecified",
+      "budget_unit": null,
+      "budget_unit_source": null,
+      "card_source": "carousel",
+      "badges": [],
+      "parser_warnings": [],
+      "url": "https://profi.ru/backoffice/n.php?o=96710030",
+      "category": "other",
+      "category_label": "Другие задачи",
+      "profile_fit": "other",
+      "fit_label": "Другие задачи",
+      "match_terms": [],
+      "fit_reason": "Прямые совпадения с инженерным профилем не найдены.",
+      "parser_version": "4.4",
+      "capture_day": "2026-12-07",
+      "first_seen": "2026-12-07T08:11:09+03:00",
+      "last_seen": "2026-12-07T08:11:09+03:00",
+      "times_seen": 1,
+      "observed_dates": [
+        "2026-12-07"
       ],
       "is_current": true
     }
