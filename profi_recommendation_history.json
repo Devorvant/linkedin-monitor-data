@@ -1,13 +1,27 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T05:14:09+00:00",
+  "generated_at": "2026-12-19T05:12:55+00:00",
   "runs": [
+    {
+      "snapshot_id": "66627583c9fba591",
+      "date": "2026-12-19",
+      "captured_at": "2026-12-19T08:11:10+03:00",
+      "analyzed_at": "2026-12-19T08:12:55+03:00",
+      "ref": "main",
+      "path": "profi_recommendations.json",
+      "status": "AI",
+      "orders": 77,
+      "ai_orders": 77,
+      "respond": 0,
+      "clarify": 27,
+      "skip": 50
+    },
     {
       "snapshot_id": "25680caeba3aada1",
       "date": "2026-12-18",
       "captured_at": "2026-12-18T08:11:11+03:00",
       "analyzed_at": "2026-12-18T08:14:08+03:00",
-      "ref": "main",
+      "ref": "1d44f38f44fc81fe862d3cb5561cf64a318a7b1d",
       "path": "profi_recommendations.json",
       "status": "PARTIAL",
       "orders": 89,
@@ -480,11 +494,11 @@
     }
   ],
   "summary": {
-    "snapshots": 34,
-    "unique_orders": 1196,
-    "days": 29,
+    "snapshots": 35,
+    "unique_orders": 1221,
+    "days": 30,
     "first_capture": "2026-10-12T10:11:28+03:00",
-    "last_capture": "2026-12-18T08:11:11+03:00"
+    "last_capture": "2026-12-19T08:11:10+03:00"
   },
   "daily": [
     {
@@ -602,6 +616,10 @@
     {
       "date": "2026-12-18",
       "unique_orders": 89
+    },
+    {
+      "date": "2026-12-19",
+      "unique_orders": 77
     }
   ],
   "scope_note": "Индекс уже опубликованных версий файла в Git. Архив не подтверждает, что заказ открыт."

@@ -1,28 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:11:48+00:00",
+  "generated_at": "2026-12-19T05:11:39+00:00",
   "status": "OK",
-  "captured_at": "2026-12-18T08:11:11+03:00",
+  "captured_at": "2026-12-19T08:11:10+03:00",
   "parser_version": "4.4",
   "summary": {
-    "orders": 89,
-    "remote_orders": 72,
-    "with_budget": 65,
+    "orders": 77,
+    "remote_orders": 58,
+    "with_budget": 55,
     "profile_relevant": 21,
     "high_fit": 3,
     "categories": {
-      "other": 32,
-      "embedded": 3,
-      "software": 8,
-      "education": 28,
-      "engineering": 14,
-      "ai_data": 4
+      "other": 26,
+      "software": 5,
+      "education": 25,
+      "ai_data": 4,
+      "controls": 1,
+      "engineering": 12,
+      "embedded": 4
     },
-    "new_observed": 47,
-    "unique_observed": 1309,
-    "scans": 33,
+    "new_observed": 25,
+    "unique_observed": 1334,
+    "scans": 34,
     "first_capture": "2026-08-23T20:51:51+03:00",
-    "last_capture": "2026-12-18T08:11:11+03:00"
+    "last_capture": "2026-12-19T08:11:10+03:00"
   },
   "warning": null,
   "daily": [
@@ -580,9 +581,77 @@
         "engineering": 14,
         "ai_data": 4
       }
+    },
+    {
+      "date": "2026-12-19",
+      "scans": 1,
+      "new_observed": 25,
+      "orders": 77,
+      "remote_orders": 58,
+      "with_budget": 55,
+      "profile_relevant": 21,
+      "high_fit": 3,
+      "categories": {
+        "other": 26,
+        "software": 5,
+        "education": 25,
+        "ai_data": 4,
+        "controls": 1,
+        "engineering": 12,
+        "embedded": 4
+      }
     }
   ],
   "runs": [
+    {
+      "scan_id": "08a0ac66ae152173",
+      "date": "2026-12-19",
+      "captured_at": "2026-12-19T08:11:10+03:00",
+      "source_filename": "profi_orders_2026-12-19_08-11-10.mhtml",
+      "parser_version": "4.4",
+      "new_observed": 25,
+      "new_ids": [
+        "97078590",
+        "97077739",
+        "97075792",
+        "97075098",
+        "97078291",
+        "97058717",
+        "97058002",
+        "97078271",
+        "97075003",
+        "97062910",
+        "97060694",
+        "97074068",
+        "97062652",
+        "97072850",
+        "97025334",
+        "97040341",
+        "97066549",
+        "97077299",
+        "96973128",
+        "97073252",
+        "97077693",
+        "97078098",
+        "97077373",
+        "97069624",
+        "97069083"
+      ],
+      "orders": 77,
+      "remote_orders": 58,
+      "with_budget": 55,
+      "profile_relevant": 21,
+      "high_fit": 3,
+      "categories": {
+        "other": 26,
+        "software": 5,
+        "education": 25,
+        "ai_data": 4,
+        "controls": 1,
+        "engineering": 12,
+        "embedded": 4
+      }
+    },
     {
       "scan_id": "146ca3025f41c674",
       "date": "2026-12-18",
