@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T05:11:56+00:00",
+  "generated_at": "2026-12-27T05:11:52+00:00",
   "status": "OK",
-  "captured_at": "2026-12-26T08:11:09+03:00",
+  "captured_at": "2026-12-27T08:11:09+03:00",
   "parser_version": "4.4",
   "summary": {
-    "orders": 71,
-    "remote_orders": 52,
-    "with_budget": 58,
-    "profile_relevant": 18,
-    "high_fit": 1,
+    "orders": 62,
+    "remote_orders": 46,
+    "with_budget": 47,
+    "profile_relevant": 15,
+    "high_fit": 2,
     "categories": {
-      "other": 25,
+      "other": 22,
       "software": 3,
-      "engineering": 14,
-      "ai_data": 2,
-      "education": 25,
-      "embedded": 2
+      "education": 22,
+      "engineering": 12,
+      "embedded": 2,
+      "ai_data": 1
     },
-    "new_observed": 46,
-    "unique_observed": 1433,
-    "scans": 36,
+    "new_observed": 16,
+    "unique_observed": 1449,
+    "scans": 37,
     "first_capture": "2026-08-23T20:51:51+03:00",
-    "last_capture": "2026-12-26T08:11:09+03:00"
+    "last_capture": "2026-12-27T08:11:09+03:00"
   },
   "warning": null,
   "daily": [
@@ -635,9 +635,66 @@
         "education": 25,
         "embedded": 2
       }
+    },
+    {
+      "date": "2026-12-27",
+      "scans": 1,
+      "new_observed": 16,
+      "orders": 62,
+      "remote_orders": 46,
+      "with_budget": 47,
+      "profile_relevant": 15,
+      "high_fit": 2,
+      "categories": {
+        "other": 22,
+        "software": 3,
+        "education": 22,
+        "engineering": 12,
+        "embedded": 2,
+        "ai_data": 1
+      }
     }
   ],
   "runs": [
+    {
+      "scan_id": "1b293143a8f5a3ab",
+      "date": "2026-12-27",
+      "captured_at": "2026-12-27T08:11:09+03:00",
+      "source_filename": "profi_orders_2026-12-27_08-11-09.mhtml",
+      "parser_version": "4.4",
+      "new_observed": 16,
+      "new_ids": [
+        "97279150",
+        "97277129",
+        "97268361",
+        "97268165",
+        "97279956",
+        "96574668",
+        "97274960",
+        "97274708",
+        "97278629",
+        "97273455",
+        "97277079",
+        "97275954",
+        "97277992",
+        "97277385",
+        "97280020",
+        "97271982"
+      ],
+      "orders": 62,
+      "remote_orders": 46,
+      "with_budget": 47,
+      "profile_relevant": 15,
+      "high_fit": 2,
+      "categories": {
+        "other": 22,
+        "software": 3,
+        "education": 22,
+        "engineering": 12,
+        "embedded": 2,
+        "ai_data": 1
+      }
+    },
     {
       "scan_id": "3cbca4171319c5f5",
       "date": "2026-12-26",
